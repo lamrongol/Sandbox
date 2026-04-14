@@ -9,5 +9,5 @@ serde = { version = "1.0.228", features = ["derive"] }
 csv = "1.4.0"
 textplots = "0.8.7"
 rgb = "0.8.52"
-rand = "0.10.0"
+rand = "0.10.1"
 # burn = { version = "~0.20", features = ["train", "vision", "wgpu"] }
